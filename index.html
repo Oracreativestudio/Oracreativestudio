@@ -3,111 +3,399 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ora Creative Studio</title>
-<meta name="claude:search" content="Website for Ora Creative Studio, a creative studio in Kampala led by Kagoda Paul. Visitors read about its brand identity, content and social media, and event photography and video services, see selected client work, and get in touch by email or phone. Warm cream and charcoal design with a terracotta accent. Similar to a design agency portfolio site.">
+<title>Ora Creative Studio | Brand identity, content and photography in Kampala</title>
+<meta name="description" content="Ora Creative Studio is a Kampala creative studio led by Kagoda Paul. Brand identity, social media and content, photography and videography.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ora Creative Studio">
+<meta property="og:description" content="We turn ideas into things people remember. Brand identity, content and visual storytelling from Kampala, Uganda.">
+<meta property="og:image" content="images/hero.jpg">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B1A17'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23F4EFE6' stroke-width='3.5'/%3E%3Ccircle cx='25' cy='25' r='2.5' fill='%23B6401A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F4EFE6;--fg:#1B1A17;--card:#EAE3D5;--acc:#B6401A;--muted:#5A554C;--line:rgba(27,26,23,.18);
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1B1A17;--fg:#F4EFE6;--card:#26241F;--acc:#E8683A;--muted:#B5AEA1;--line:rgba(244,239,230,.2);color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#1B1A17;--fg:#F4EFE6;--card:#26241F;--acc:#E8683A;--muted:#B5AEA1;--line:rgba(244,239,230,.2);color-scheme:dark}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+/* ===== Brand tokens: edit colours here ===== */
+:root{--cream:#F4EFE6;--ink:#1B1A17;--red:#B6401A;--beige:#EAE3D5;--white:#fff;--muted:#5A554C;--line:rgba(27,26,23,.2);
+--serif:Fraunces,Georgia,serif;--sans:Inter,system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:400 18px/1.6 Inter,system-ui,sans-serif}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-header{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
-.logo{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:22px;text-decoration:none}
-.logo span{color:var(--acc)}
-nav{display:flex;gap:24px;font-size:15px}
-nav a{text-decoration:none;color:var(--muted)}
-nav a:hover{color:var(--fg)}
-.hero{padding:88px 0 96px}
-.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:600;margin:0 0 20px}
-h1{font-size:clamp(44px,9vw,104px);max-width:12ch}
-.lead{font-size:clamp(18px,2.4vw,24px);color:var(--muted);max-width:34em;margin:28px 0 36px}
-.btn{display:inline-block;background:var(--acc);color:#1B1A17;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;margin-right:12px}
-.btn.ghost{background:none;color:var(--fg);border:1.5px solid var(--line)}
-section{padding:72px 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(32px,5vw,52px);margin-bottom:40px;max-width:18ch}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:var(--card);border-radius:14px;padding:32px}
-.card h3{font-size:26px;margin-bottom:12px}
-.card p{margin:0;color:var(--muted)}
-.tag{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);font-weight:600;margin-bottom:14px!important}
-.num{font-family:Fraunces,Georgia,serif;font-size:44px;color:var(--acc);margin-bottom:8px!important}
-.about p{font-size:clamp(20px,2.6vw,28px);max-width:30em;margin:0 0 20px}
-.cta{text-align:center}
-.cta h2{margin:0 auto 24px;max-width:16ch}
-.cta .lead{margin:0 auto 32px}
-.contact-links{font-size:20px}
-.contact-links a{display:block;margin:6px 0}
-footer{padding:32px 0;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
-@media (max-width:560px){nav{gap:14px;font-size:14px}.hero{padding:56px 0 64px}}
+h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.02;letter-spacing:-.02em}
+h1{font-weight:800;font-size:clamp(46px,9.2vw,136px);text-transform:uppercase}
+h2{font-weight:800;font-size:clamp(34px,6vw,76px);text-transform:uppercase;max-width:14ch}
+h3{font-weight:600;font-size:clamp(24px,3vw,34px);letter-spacing:-.01em}
+p{margin:0}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.sr{position:absolute;left:-999px}.sr:focus{left:12px;top:12px;background:var(--ink);color:var(--cream);padding:10px 16px;z-index:99}
+section{padding:clamp(72px,11vw,150px) 0}
+.kicker{font-size:14px;font-weight:600;color:var(--red);margin-bottom:22px}
+.lead{font-size:clamp(18px,2vw,22px);color:var(--muted);max-width:36em}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;background:var(--red);color:var(--white);font:600 15px var(--sans);text-decoration:none;border:2px solid var(--red);cursor:pointer;transition:background .25s,color .25s,transform .25s var(--ease)}
+.btn:hover{background:var(--ink);border-color:var(--ink)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:none;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--cream)}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(244,239,230,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font:800 28px var(--serif);text-decoration:none;letter-spacing:.04em}
+.logo i{color:var(--red);font-style:normal}
+nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0;align-items:center}
+nav a{text-decoration:none;font-size:15px;font-weight:500;position:relative}
+nav a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+nav a:not(.btn):hover::after{transform:scaleX(1)}
+nav .btn{padding:10px 20px;color:var(--white)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;padding:0}
+.burger span{display:block;width:26px;height:2px;background:var(--ink);margin:6px auto;transition:transform .3s var(--ease),opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+@media(max-width:860px){
+.burger{display:block}
+nav{position:absolute;left:0;right:0;top:100%;background:var(--cream);border-bottom:1px solid var(--line);clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .4s var(--ease),visibility .4s}
+nav.open{clip-path:inset(0);visibility:visible}
+nav ul{flex-direction:column;align-items:flex-start;gap:0;padding:12px clamp(20px,4vw,48px) 28px}
+nav li{width:100%;border-bottom:1px solid var(--line)}
+nav a{display:block;padding:16px 0;font:600 26px var(--serif)}
+nav a:not(.btn)::after{display:none}
+nav li:last-child{border:0;padding-top:20px}
+nav .btn{display:inline-flex;font:600 15px var(--sans);padding:15px 28px}}
+
+/* Placeholders: drop a real photo at the img src and it covers the placeholder */
+.ph{position:relative;overflow:hidden;background:var(--beige);color:var(--muted)}
+.ph.dark{background:var(--ink);color:#8d877b}
+.ph.red{background:var(--red);color:#f1c7b6}
+.ph::before{content:attr(data-label);position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;font:500 14px var(--sans)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+
+/* Hero */
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(60px,8vw,110px)}
+.hero h1{margin-bottom:clamp(28px,4vw,48px)}
+.hero-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,64px);align-items:end}
+.hero .lead{margin-bottom:32px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.hero .ph{aspect-ratio:4/3}
+.loc{margin-top:14px;font-size:14px;color:var(--muted);display:flex;gap:10px;align-items:center}
+.loc::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--red)}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.hero h1,.hero-grid>*{animation:up 1s var(--ease) both}
+.hero-grid>:nth-child(1){animation-delay:.15s}.hero-grid>:nth-child(2){animation-delay:.3s}
+
+/* Work */
+.work-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:56px;flex-wrap:wrap}
+.work{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(20px,3vw,40px)}
+.proj{display:block;text-align:left;background:none;border:0;padding:0;cursor:pointer;font:inherit;color:inherit}
+.proj .ph{width:100%}
+.proj:hover .ph img{transform:scale(1.05)}
+.proj .meta{display:flex;justify-content:space-between;gap:16px;padding-top:16px;border-top:2px solid var(--ink);margin-top:16px}
+.proj h3{font-size:clamp(22px,2.4vw,30px)}
+.proj .cat{font-size:14px;color:var(--muted);margin-top:4px}
+.proj .open{font-size:14px;font-weight:600;color:var(--red);white-space:nowrap;border-bottom:2px solid transparent;transition:border-color .2s}
+.proj:hover .open{border-color:var(--red)}
+.p1{grid-column:1/8}.p1 .ph{aspect-ratio:4/3}
+.p2{grid-column:8/13;margin-top:clamp(0px,10vw,140px)}.p2 .ph{aspect-ratio:3/4}
+.p3{grid-column:3/11}.p3 .ph{aspect-ratio:16/9}
+@media(max-width:760px){.p1,.p2,.p3{grid-column:1/-1;margin-top:0}}
+
+/* Case study dialog */
+dialog{border:0;padding:0;width:min(1000px,94vw);max-height:92vh;background:var(--cream);color:var(--ink);overflow:auto}
+dialog::backdrop{background:rgba(27,26,23,.75)}
+dialog[open]{animation:up .5s var(--ease)}
+.cs{padding:clamp(24px,4vw,56px)}
+.cs-top{display:flex;justify-content:space-between;align-items:start;gap:20px}
+.cs h2{font-size:clamp(30px,5vw,56px);max-width:none;text-transform:none;margin:8px 0 28px}
+.x{background:none;border:2px solid var(--ink);width:44px;height:44px;font-size:22px;cursor:pointer;flex:none}
+.x:hover{background:var(--ink);color:var(--cream)}
+.cs .ph{aspect-ratio:16/9;margin-bottom:12px}
+.cs-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:32px}
+.cs-grid .ph{aspect-ratio:4/3;margin:0}
+.cs dl{display:grid;grid-template-columns:140px 1fr;gap:10px 24px;margin:0 0 32px;border-top:1px solid var(--line);padding-top:24px}
+.cs dt{font-weight:600}.cs dd{margin:0;color:var(--muted)}
+@media(max-width:600px){.cs-grid{grid-template-columns:1fr}.cs dl{grid-template-columns:1fr;gap:2px}.cs dd{margin-bottom:12px}}
+
+/* Services: ruled rows */
+#services{background:var(--ink);color:var(--cream)}
+#services .kicker{color:#e8683a}
+.svc{display:grid;grid-template-columns:90px 1.1fr 1.4fr auto;gap:clamp(16px,3vw,40px);padding:40px 0;border-top:1px solid rgba(244,239,230,.25);align-items:start}
+.svc:last-child{border-bottom:1px solid rgba(244,239,230,.25)}
+.svc .n{font:400 44px var(--serif);color:#e8683a;line-height:1}
+.svc p{color:#bdb6a8}
+.svc a{color:var(--cream);font-weight:600;text-decoration:none;border-bottom:2px solid #e8683a;white-space:nowrap;padding-bottom:2px}
+.svc a:hover{color:#e8683a}
+#services h2{margin-bottom:56px}
+@media(max-width:860px){.svc{grid-template-columns:60px 1fr}.svc p,.svc a{grid-column:2}.svc a{justify-self:start}}
+
+/* About */
+.about{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,96px);align-items:center}
+.about .ph{aspect-ratio:4/5}
+.about h2{margin-bottom:32px}
+.about p+p{margin-top:18px}
+.sign{margin-top:28px;font:italic 400 22px var(--serif)}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+
+/* Process timeline */
+#process{background:var(--beige)}
+#process h2{margin-bottom:64px}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.tl li{position:relative;padding:32px 28px 0 0;border-top:3px solid var(--ink)}
+.tl li::before{content:"";position:absolute;top:-9px;left:0;width:15px;height:15px;background:var(--red);border-radius:50%}
+.tl .n{font:400 18px var(--serif);color:var(--red);margin-bottom:10px;display:block}
+.tl p{color:var(--muted);margin-top:12px}
+@media(max-width:860px){.tl{grid-template-columns:1fr;gap:0;border-left:3px solid var(--ink);margin-left:7px}
+.tl li{border:0;padding:0 0 40px 32px}.tl li::before{top:6px;left:-10px}}
+
+/* Testimonials */
+.tq{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+.tq figure{margin:0;padding:32px 0 0;border-top:2px solid var(--ink)}
+.tq blockquote{margin:0 0 20px;font:italic 400 22px/1.4 var(--serif);color:var(--muted)}
+.tq figcaption{font-size:14px;font-weight:600}
+.tq .flag{display:inline-block;margin-top:6px;font-size:12px;font-weight:600;background:var(--red);color:#fff;padding:3px 9px}
+section h2.sp{margin-bottom:56px}
+@media(max-width:860px){.tq{grid-template-columns:1fr}}
+
+/* FAQ */
+#faq{background:var(--beige)}
+.faq{display:grid;grid-template-columns:4fr 7fr;gap:clamp(24px,6vw,96px)}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:20px 0;font:600 clamp(20px,2.2vw,26px) var(--serif);display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 30px var(--sans);color:var(--red);transition:transform .3s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 24px;color:var(--muted);max-width:40em}
+@media(max-width:860px){.faq{grid-template-columns:1fr}}
+
+/* Contact */
+#contact h2{max-width:18ch;margin-bottom:56px}
+.contact{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,96px)}
+.direct a.row{display:block;text-decoration:none;padding:18px 0;border-top:1px solid var(--line)}
+.direct a.row:last-of-type{border-bottom:1px solid var(--line)}
+.direct small{display:block;font-size:13px;color:var(--muted)}
+.direct b{font:600 clamp(20px,2.4vw,26px) var(--serif);word-break:break-all}
+.direct a.row:hover b{color:var(--red)}
+.direct .btn{margin-top:28px;background:#1f7a4a;border-color:#1f7a4a}
+.direct .btn:hover{background:var(--ink);border-color:var(--ink)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+form .full{grid-column:1/-1}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+input,select,textarea{width:100%;font:400 16px var(--sans);color:var(--ink);background:var(--white);border:1.5px solid var(--ink);border-radius:0;padding:13px 14px}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--red);outline-offset:0}
+textarea{min-height:140px;resize:vertical}
+.note{font-size:14px;color:var(--muted)}
+@media(max-width:860px){.contact{grid-template-columns:1fr}}
+@media(max-width:520px){form{grid-template-columns:1fr}}
+
+/* Footer */
+footer{background:var(--ink);color:var(--cream);padding:72px 0 calc(32px + env(safe-area-inset-bottom,0px))}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:40px;margin-bottom:56px}
+footer .logo{font-size:44px}
+footer p,footer li{color:#bdb6a8;font-size:15px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer h3{font:600 14px var(--sans);margin-bottom:16px;color:var(--cream);letter-spacing:0}
+footer a{text-decoration:none}footer a:hover{color:#e8683a}
+.copy{border-top:1px solid rgba(244,239,230,.2);padding-top:24px;font-size:14px;color:#8d877b}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr 1fr}.fgrid>:first-child{grid-column:1/-1}}
+
+/* Scroll reveal (only when JS is on) */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<a class="sr" href="#main">Skip to content</a>
 <header>
-<a class="logo" href="#top">Ora<span>.</span></a>
-<nav><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+<div class="wrap bar">
+<a class="logo" href="#top" aria-label="Ora Creative Studio, home">ORA<i>.</i></a>
+<button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<nav id="menu" aria-label="Main">
+<ul>
+<li><a href="#top">Home</a></li><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
+<li><a class="btn" href="#contact">Start a Project</a></li>
+</ul>
+</nav>
+</div>
 </header>
 
+<main id="main">
 <div class="hero" id="top">
-<p class="eyebrow">Creative studio · Kampala</p>
-<h1>Brands that stand out.</h1>
-<p class="lead">Ora Creative Studio helps Kampala businesses look like what they believe, through brand identity, content and social media, and event photography and video.</p>
-<a class="btn" href="#contact">Start a project</a><a class="btn ghost" href="#work">See our work</a>
+<div class="wrap">
+<h1>We turn ideas into things people remember.</h1>
+<div class="hero-grid">
+<div>
+<p class="lead">From building distinctive brands to creating meaningful visual experiences, Ora helps businesses tell their stories and connect with the people who matter.</p>
+<div class="cta-row"><a class="btn" href="#contact">Start a Project</a><a class="btn ghost" href="#work">Explore Our Work</a></div>
+</div>
+<div>
+<!-- REPLACE: put your hero photo at images/hero.jpg -->
+<div class="ph dark" data-label="Hero image: add images/hero.jpg"><img src="images/hero.jpg" alt="Ora Creative Studio at work in Kampala" onerror="this.remove()"></div>
+<p class="loc">Kampala, Uganda</p>
+</div>
+</div>
+</div>
 </div>
 
-<section id="services">
-<p class="eyebrow">What we do</p>
-<h2>Three ways we help your brand grow.</h2>
-<div class="grid">
-<div class="card"><p class="tag">01</p><h3>Brand identity</h3><p>Strategy, naming, logos, colour palettes and fonts, and the systems that hold them together.</p></div>
-<div class="card"><p class="tag">02</p><h3>Content &amp; social media</h3><p>Social media management and product visuals that look as good as they feel.</p></div>
-<div class="card"><p class="tag">03</p><h3>Events</h3><p>Photography and videography that captures the day as it felt.</p></div>
+<section id="work">
+<div class="wrap">
+<div class="work-head rv"><div><p class="kicker">Selected work</p><h2>Brands we’ve worked with.</h2></div></div>
+<div class="work">
+<!-- REPLACE: set each img src to your project image, keep the alt text meaningful -->
+<button class="proj p1 rv" data-case="c1"><div class="ph" data-label="Add images/meremenya.jpg"><img src="images/meremenya.jpg" alt="Social media content for Meremenya Mattresses &amp; Beddings" loading="lazy" onerror="this.remove()"></div><div class="meta"><div><h3>Meremenya Mattresses &amp; Beddings</h3><p class="cat">Social media management</p></div><span class="open">View project</span></div></button>
+<button class="proj p2 rv" data-case="c2"><div class="ph red" data-label="Add images/beth-snacks.jpg"><img src="images/beth-snacks.jpg" alt="Brand identity for Beth Snacks &amp; Bites" loading="lazy" onerror="this.remove()"></div><div class="meta"><div><h3>Beth Snacks &amp; Bites</h3><p class="cat">Brand identity</p></div><span class="open">View project</span></div></button>
+<button class="proj p3 rv" data-case="c3"><div class="ph dark" data-label="Add images/silverback.jpg"><img src="images/silverback.jpg" alt="Graphic design for Premier Silverback Safari" loading="lazy" onerror="this.remove()"></div><div class="meta"><div><h3>Premier Silverback Safari</h3><p class="cat">Graphic design</p></div><span class="open">View project</span></div></button>
+</div>
 </div>
 </section>
 
-<section id="work">
-<p class="eyebrow">Selected work</p>
-<h2>Brands we’ve worked with.</h2>
-<div class="grid">
-<div class="card"><p class="tag">Social media</p><h3>Meremenya Mattresses &amp; Beddings</h3><p>Managed the brand’s social media pages for six months.</p></div>
-<div class="card"><p class="tag">Brand identity</p><h3>Beth Snacks &amp; Bites</h3><p>Designed their brand identity, creating their colour palette and fonts to make them stand out.</p></div>
-<div class="card"><p class="tag">Graphic design</p><h3>Premier Silverback Safari</h3><p>Served as the company’s graphic designer.</p></div>
+<section id="services">
+<div class="wrap">
+<h2 class="rv">Three ways we help your brand grow.</h2>
+<div class="svc rv"><span class="n">01</span><h3>Brand Identity</h3><p>Brand strategy, logo design, visual identity, typography, colour systems and brand guidelines.</p><a href="#contact" data-svc="Brand identity">Enquire</a></div>
+<div class="svc rv"><span class="n">02</span><h3>Content &amp; Digital Marketing</h3><p>Social media management, content strategy, graphic design, video editing and digital content production.</p><a href="#contact" data-svc="Content & digital marketing">Enquire</a></div>
+<div class="svc rv"><span class="n">03</span><h3>Photography &amp; Videography</h3><p>Event coverage, commercial photography, promotional videos, corporate productions and storytelling.</p><a href="#contact" data-svc="Photography & videography">Enquire</a></div>
+</div>
+</section>
+
+<section id="about">
+<div class="wrap about">
+<!-- REPLACE: founder portrait at images/kagoda-paul.jpg -->
+<div class="ph rv" data-label="Founder portrait: add images/kagoda-paul.jpg"><img src="images/kagoda-paul.jpg" alt="Portrait of Kagoda Paul, founder of Ora Creative Studio" loading="lazy" onerror="this.remove()"></div>
+<div class="rv">
+<p class="kicker">About Ora</p>
+<h2>Creativity with purpose. Stories with meaning.</h2>
+<p class="lead">Ora Creative Studio is a Kampala-based creative studio led by Kagoda Paul.</p>
+<p>We believe good creative work goes beyond making things look beautiful. It should communicate, connect and leave an impression. That belief shapes every identity we design, every page we manage and every event we capture.</p>
+<p class="sign">Kagoda Paul, Founder</p>
+</div>
 </div>
 </section>
 
 <section id="process">
-<p class="eyebrow">How we work</p>
-<h2>A simple process, done properly.</h2>
-<div class="grid">
-<div class="card"><p class="num">01</p><h3>Listen</h3><p>Your goals, your audience and the story behind the brand.</p></div>
-<div class="card"><p class="num">02</p><h3>Concept</h3><p>Bold directions for you to react to.</p></div>
-<div class="card"><p class="num">03</p><h3>Craft</h3><p>We refine the chosen direction fully.</p></div>
-<div class="card"><p class="num">04</p><h3>Launch</h3><p>We deliver and stay on hand to support.</p></div>
+<div class="wrap">
+<h2 class="rv">A simple process, done properly.</h2>
+<ol class="tl">
+<li class="rv"><span class="n">01</span><h3>Discover</h3><p>Understanding the client’s business, goals and audience.</p></li>
+<li class="rv"><span class="n">02</span><h3>Concept</h3><p>Developing creative directions and ideas.</p></li>
+<li class="rv"><span class="n">03</span><h3>Create</h3><p>Bringing the selected direction to life.</p></li>
+<li class="rv"><span class="n">04</span><h3>Deliver</h3><p>Finalising and delivering the work.</p></li>
+</ol>
 </div>
 </section>
 
-<section id="about" class="about">
-<p class="eyebrow">About</p>
-<h2>A studio led by Kagoda Paul.</h2>
-<p>Ora Creative Studio is based in Kampala. We work with growing brands to build identities, run their social media and capture their events, so they look like what they believe.</p>
-</section>
-
-<section id="contact" class="cta">
-<p class="eyebrow">Contact</p>
-<h2>Let’s make something worth remembering.</h2>
-<p class="lead">Tell us about your brand and what you need. We’ll get back to you.</p>
-<a class="btn" href="mailto:kagodapaul18@gmail.com">Email us</a><a class="btn ghost" href="tel:0707995604">Call 0707995604</a>
-<p class="contact-links" style="margin-top:36px;color:var(--muted)">kagodapaul18@gmail.com · Oracreativeagency</p>
-</section>
-
-<footer>© Ora Creative Studio · Kampala</footer>
+<section id="testimonials">
+<div class="wrap">
+<h2 class="sp rv">What clients say.</h2>
+<div class="tq">
+<!-- REPLACE: swap each placeholder with a real quote and name, then delete the .flag span -->
+<figure class="rv"><blockquote>Placeholder: add a real client quote here.</blockquote><figcaption>Client name, business<br><span class="flag">Placeholder, replace before publishing</span></figcaption></figure>
+<figure class="rv"><blockquote>Placeholder: add a real client quote here.</blockquote><figcaption>Client name, business<br><span class="flag">Placeholder, replace before publishing</span></figcaption></figure>
+<figure class="rv"><blockquote>Placeholder: add a real client quote here.</blockquote><figcaption>Client name, business<br><span class="flag">Placeholder, replace before publishing</span></figcaption></figure>
 </div>
+</div>
+</section>
+
+<section id="faq">
+<div class="wrap faq">
+<div class="rv"><p class="kicker">Questions</p><h2>Good to know.</h2></div>
+<div class="rv">
+<details><summary>What services does Ora offer?</summary><p>Brand identity, content and digital marketing, and photography and videography. See the services section above for the full list.</p></details>
+<details><summary>How do I start a project?</summary><p>Fill in the enquiry form below, email kagodapaul18@gmail.com, call 0707995604 or message us on WhatsApp. Tell us about your business and what you need.</p></details>
+<details><summary>Does Ora work with businesses outside Kampala?</summary><p>Get in touch with your location and project details and we’ll confirm what’s possible.</p></details>
+<details><summary>How long does a typical project take?</summary><p>It depends on the scope. Send us your details and we’ll give you a timeline for your project.</p></details>
+<details><summary>How can I get a quotation?</summary><p>Send the enquiry form with your service and estimated budget, and we’ll reply with a quotation.</p></details>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<p class="kicker rv">Contact</p>
+<h2 class="rv">Let’s make something worth remembering.</h2>
+<div class="contact">
+<div class="direct rv">
+<a class="row" href="mailto:kagodapaul18@gmail.com"><small>Email</small><b>kagodapaul18@gmail.com</b></a>
+<a class="row" href="tel:0707995604"><small>Phone</small><b>0707995604</b></a>
+<a class="row" href="https://www.instagram.com/oracreativeagency" target="_blank" rel="noopener"><small>Instagram</small><b>Oracreativeagency</b></a>
+<a class="btn" href="https://wa.me/256707995604?text=Hello%20Ora%2C%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener">Chat on WhatsApp</a>
+</div>
+<form id="enq" class="rv">
+<div><label for="f-name">Full name</label><input id="f-name" required autocomplete="name"></div>
+<div><label for="f-biz">Business name</label><input id="f-biz" autocomplete="organization"></div>
+<div><label for="f-mail">Email</label><input id="f-mail" type="email" required autocomplete="email"></div>
+<div><label for="f-tel">Phone / WhatsApp</label><input id="f-tel" type="tel" autocomplete="tel"></div>
+<div><label for="f-svc">Service required</label><select id="f-svc" required><option value="">Choose a service</option><option>Brand identity</option><option>Content &amp; digital marketing</option><option>Photography &amp; videography</option><option>Not sure yet</option></select></div>
+<div><label for="f-bud">Estimated budget</label><input id="f-bud" placeholder="e.g. UGX 1,000,000"></div>
+<div class="full"><label for="f-msg">Project details</label><textarea id="f-msg" required></textarea></div>
+<div class="full"><button class="btn" type="submit">Send enquiry</button><p class="note" style="margin-top:12px">This opens your email app with the enquiry filled in, addressed to Ora.</p></div>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="fgrid">
+<div><a class="logo" href="#top">ORA<i>.</i></a><p style="margin-top:14px;max-width:26em">A Kampala creative studio for brand identity, content and visual storytelling.</p></div>
+<div><h3>Explore</h3><ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div><h3>Social</h3><ul><li><a href="https://www.instagram.com/oracreativeagency" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://wa.me/256707995604" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+<div><h3>Get in touch</h3><ul><li><a href="mailto:kagodapaul18@gmail.com">kagodapaul18@gmail.com</a></li><li><a href="tel:0707995604">0707995604</a></li><li>Kampala, Uganda</li></ul></div>
+</div>
+<p class="copy">© <span id="yr">2026</span> Ora Creative Studio. All rights reserved.</p>
+</div>
+</footer>
+
+<!-- Case study dialogs. Edit text and images freely. -->
+<dialog id="c1" aria-labelledby="c1t"><div class="cs"><div class="cs-top"><div><p class="kicker">Social media management</p><h2 id="c1t">Meremenya Mattresses &amp; Beddings</h2></div><button class="x" data-close aria-label="Close">&times;</button></div>
+<div class="ph" data-label="Add images/meremenya.jpg"><img src="images/meremenya.jpg" alt="Meremenya social media content" onerror="this.remove()"></div>
+<div class="cs-grid"><div class="ph" data-label="Add images/meremenya-2.jpg"><img src="images/meremenya-2.jpg" alt="Meremenya post design" onerror="this.remove()"></div><div class="ph" data-label="Add images/meremenya-3.jpg"><img src="images/meremenya-3.jpg" alt="Meremenya product visual" onerror="this.remove()"></div></div>
+<dl><dt>Client</dt><dd>Meremenya Mattresses &amp; Beddings</dd><dt>Service</dt><dd>Social media management</dd><dt>Scope</dt><dd>Managed the brand’s social media pages for six months.</dd></dl>
+<a class="btn" href="#contact" data-close>Start a similar project</a></div></dialog>
+
+<dialog id="c2" aria-labelledby="c2t"><div class="cs"><div class="cs-top"><div><p class="kicker">Brand identity</p><h2 id="c2t">Beth Snacks &amp; Bites</h2></div><button class="x" data-close aria-label="Close">&times;</button></div>
+<div class="ph red" data-label="Add images/beth-snacks.jpg"><img src="images/beth-snacks.jpg" alt="Beth Snacks &amp; Bites brand identity" onerror="this.remove()"></div>
+<div class="cs-grid"><div class="ph" data-label="Add images/beth-snacks-2.jpg"><img src="images/beth-snacks-2.jpg" alt="Beth Snacks &amp; Bites colour palette" onerror="this.remove()"></div><div class="ph" data-label="Add images/beth-snacks-3.jpg"><img src="images/beth-snacks-3.jpg" alt="Beth Snacks &amp; Bites typography" onerror="this.remove()"></div></div>
+<dl><dt>Client</dt><dd>Beth Snacks &amp; Bites</dd><dt>Service</dt><dd>Brand identity, graphic design</dd><dt>Scope</dt><dd>Designed their brand identity, creating their colour palette and fonts to make them stand out.</dd></dl>
+<a class="btn" href="#contact" data-close>Start a similar project</a></div></dialog>
+
+<dialog id="c3" aria-labelledby="c3t"><div class="cs"><div class="cs-top"><div><p class="kicker">Graphic design</p><h2 id="c3t">Premier Silverback Safari</h2></div><button class="x" data-close aria-label="Close">&times;</button></div>
+<div class="ph dark" data-label="Add images/silverback.jpg"><img src="images/silverback.jpg" alt="Premier Silverback Safari graphic design" onerror="this.remove()"></div>
+<div class="cs-grid"><div class="ph" data-label="Add images/silverback-2.jpg"><img src="images/silverback-2.jpg" alt="Premier Silverback Safari design" onerror="this.remove()"></div><div class="ph" data-label="Add images/silverback-3.jpg"><img src="images/silverback-3.jpg" alt="Premier Silverback Safari design" onerror="this.remove()"></div></div>
+<dl><dt>Client</dt><dd>Premier Silverback Safari</dd><dt>Service</dt><dd>Graphic design</dd><dt>Scope</dt><dd>Served as the company’s graphic designer.</dd></dl>
+<a class="btn" href="#contact" data-close>Start a similar project</a></div></dialog>
+
+<script>
+document.documentElement.classList.add('js');
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+// Mobile menu
+const burger=$('.burger'),menu=$('#menu');
+const setMenu=o=>{menu.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)};
+burger.onclick=()=>setMenu(!menu.classList.contains('open'));
+$$('#menu a').forEach(a=>a.onclick=()=>setMenu(false));
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+// Reveal on scroll
+const io='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}):null;
+$$('.rv').forEach(el=>io?io.observe(el):el.classList.add('in'));
+// Case studies
+$$('[data-case]').forEach(b=>b.onclick=()=>$('#'+b.dataset.case).showModal());
+$$('dialog').forEach(d=>{d.onclick=e=>{if(e.target===d)d.close()}});
+$$('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
+// Service enquiry preselects the service
+$$('[data-svc]').forEach(a=>a.addEventListener('click',()=>{$('#f-svc').value=a.dataset.svc.replace('&','&')}));
+// Enquiry form -> email
+$('#enq').onsubmit=e=>{e.preventDefault();
+const v=id=>$('#'+id).value.trim();
+const body=`Name: ${v('f-name')}\nBusiness: ${v('f-biz')}\nEmail: ${v('f-mail')}\nPhone/WhatsApp: ${v('f-tel')}\nService: ${v('f-svc')}\nBudget: ${v('f-bud')}\n\nProject details:\n${v('f-msg')}`;
+location.href='mailto:kagodapaul18@gmail.com?subject='+encodeURIComponent('Project enquiry from '+v('f-name'))+'&body='+encodeURIComponent(body)};
+$('#yr').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
